@@ -5,3 +5,4 @@
 ## SRS
 
 - [[Functional Requirements]]
+- [[Architecture Diagram]]
