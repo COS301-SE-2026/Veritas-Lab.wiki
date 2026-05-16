@@ -4,6 +4,7 @@
 
 ## SRS
 
-- [[Functional Requirements]]
-- [[Architecture Diagram]]
-- [[Traceability Matrix]]
+1. [[Functional Requirements]]
+1. [[Architecture Diagram]]
+1. [[Traceability Matrix]]
+1. [[Domain Model]]
