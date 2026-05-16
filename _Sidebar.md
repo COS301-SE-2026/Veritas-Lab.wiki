@@ -1,6 +1,6 @@
 # Veritas Lab Wiki
 
-## Home
+## [[Home]]
 
 ## SRS
 
