@@ -4,4 +4,4 @@
 
 ## SRS
 
-- [Functional Requirements] (Functional Requirements)
+- [[Functional Requirements|[Functional Requirements]]
