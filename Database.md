@@ -11,9 +11,9 @@ The users database is used for authentication upon log in and responsible for th
 
 ***
 
-#### Users
+### Users
 | Column | Type | Description |
-| :--- | :---: | ---: |
+| :--- | :---: | :--- |
 |UserId| UUID | This acts like the id so don't have to expose sensitive information |
 |UserEmail| VARCHAR(255) | User's unique email address|
 |UserName| VARCHAR(100) | User's display name |
@@ -32,31 +32,51 @@ This contains information that is needed for services related to cases.
 
 ***
 
-#### MediaType
+### MediaType
 
 | Column | Type | Description |
-| :--- | :---: | ---: |
-
+| :--- | :---: | :--- |
+| MediaTypeId | UUID | Unique Identifier |
+| MediaName | varchar(100) | Human readable identifier |
+| MediaExtension | varchar(10) | The file type e.g. .png |
 
 ***
 
-#### Cases 
+### Cases 
 
 | Column | Type | Description |
-| :--- | :---: | ---: |
-
+| :--- | :---: | :--- |
+| CaseId | UUID | Unique identifier |
+| CaseReviews | JSONB | Structured data for the reviews |
+| CaseName | VARCHAR(255) | Name of case |
+| CaseCreator | VARCHAR(100) | Name of creator |
+| CaseCreationDate | TIMESTAMPTZ | Timestamp of creation |
+ 
 
 ***
 
-#### Media
+### Media
 
 | Column | Type | Description |
-| :--- | :---: | ---: |
+| :--- | :---: | :--- |
+| MediaId | UUID | Unique identifier. |
+| MediaType | UUID | Referencing Mediatype table |
+| MediaBucket | VARCHAR(255) | The storage bucket location for the media. |
+| MediaUploadDate | TIMESTAMPTZ | Timestamp of media uploaded. |
 
 ***
 
 #### Reports
 
 | Column | Type | Description |
-| :--- | :---: | ---: |
+| :--- | :---: | :--- |
+| ReportId | UUID | Primary key; automatically generated unique identifier. |
+| CaseId | UUID | Foreign key referencing CaseId in the Cases table; cascades on both delete and update; cannot be null. |
+| ImageId | UUID | Foreign key referencing MediaId in the Media table; cascades on update; cannot be null. |
+| ReportArtifacts | JSONB | Semi-structured JSON data containing report artifacts. |
+| ReportFindings | TEXT | Detailed text findings for the report. |
+| ReportComments | TEXT | Additional comments or notes for the report. |
+| ReportDateCreation | TIMESTAMPTZ | Timestamp of when the report was created; defaults to the current time with time zone. |
 
+
+***
