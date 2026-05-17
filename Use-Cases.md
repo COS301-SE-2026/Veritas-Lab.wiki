@@ -1,5 +1,5 @@
 ## Use Cases
-
+<pre>
 UC1: User registers an account
 UC2: Authenticated user can login
 UC3: Authenticated user can logout
@@ -15,3 +15,4 @@ UC12: Investigator can analyse media side-by-side
 UC13: Investigator can use the provided analysis tools to analyse the media in the case
 UC14: Admin can search for users by email or user ID
 UC15: Admin can alter the role of a user
+</pre>
