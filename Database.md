@@ -64,10 +64,11 @@ This contains information that is needed for services related to cases.
 | MediaType | UUID | Referencing Mediatype table |
 | MediaBucket | VARCHAR(255) | The storage bucket location for the media. |
 | MediaUploadDate | TIMESTAMPTZ | Timestamp of media uploaded. |
+| MediaHash | VARCHAR(255) | Hash value for the uploaded media. |
 
 ***
 
-#### Reports
+### Reports
 
 | Column | Type | Description |
 | :--- | :---: | :--- |
