@@ -69,7 +69,7 @@ This contains information that is needed for services related to cases.
 
 ***
 
-#### Reports
+### Reports
 
 | Column | Type | Description |
 | :--- | :---: | :--- |
