@@ -39,7 +39,6 @@ This contains information that is needed for services related to cases.
 | MediaTypeId | UUID | Unique Identifier |
 | MediaName | varchar(100) | Human readable identifier |
 | MediaExtension | varchar(10) | The file type e.g. .png |
-| MediaBucket | VARCHAR(255) | Default storage bucket location for media. |
 
 ***
 
