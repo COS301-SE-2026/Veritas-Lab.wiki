@@ -39,6 +39,7 @@ This contains information that is needed for services related to cases.
 | MediaTypeId | UUID | Unique Identifier |
 | MediaName | varchar(100) | Human readable identifier |
 | MediaExtension | varchar(10) | The file type e.g. .png |
+| MediaBucket | VARCHAR(255) | The storage bucket location for the media. |
 
 ***
 
@@ -62,7 +63,6 @@ This contains information that is needed for services related to cases.
 | :--- | :---: | :--- |
 | MediaId | UUID | Unique identifier. |
 | MediaType | UUID | Referencing Mediatype table |
-| MediaBucket | VARCHAR(255) | The storage bucket location for the media. |
 | MediaUploadDate | TIMESTAMPTZ | Timestamp of media uploaded. |
 | MediaHash | VARCHAR(255) | Hash value for the uploaded media. |
 
