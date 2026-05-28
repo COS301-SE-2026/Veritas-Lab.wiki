@@ -80,6 +80,7 @@ This contains information that is needed for services related to cases.
 | ReportFindings | TEXT | Detailed text findings for the report. |
 | ReportComments | TEXT | Additional comments or notes for the report. |
 | ReportDateCreation | TIMESTAMPTZ | Timestamp of when the report was created; defaults to the current time with time zone. |
+There is enforce uniqueness with the combination of the ImageId and CaseId since there can not be two images that are the same in one case.
 
 
 ***
