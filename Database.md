@@ -75,6 +75,7 @@ This contains information that is needed for services related to cases.
 | ReportId | UUID | Primary key; automatically generated unique identifier. |
 | CaseId | UUID | Foreign key referencing CaseId in the Cases table; cascades on both delete and update; cannot be null. |
 | ImageId | UUID | Foreign key referencing MediaId in the Media table; cascades on update; cannot be null. |
+| ImageTitle | TEXT | This is name of the file when it was uploaded |
 | ReportArtifacts | JSONB | Semi-structured JSON data containing report artifacts. |
 | ReportFindings | TEXT | Detailed text findings for the report. |
 | ReportComments | TEXT | Additional comments or notes for the report. |
