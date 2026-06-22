@@ -21,10 +21,10 @@ R4: Extract and store metadata
     R4.1: Extract and store the metadata from a PDF
     R4.2: Extract and store the metadata from an image
     R4.3: Extract and store the metadata from an audio file
-    R4.3: Extract and store the metadata from a video file
+    R4.4: Extract and store the metadata from a video file
     R4.4: Extract and store the metadata from a linked URL
 R5: Searching and Viewing Cases
-    R5.1: Users can search for a case by caseID, date created, file type, creator and    case name.
+    R5.1: Users can search for a case by date created, creator and case name.
     R5.2: Users can view a case or report
 R6: System-Generated Report on a Submitted Case
     R6.1: Report must include a timeline of events
