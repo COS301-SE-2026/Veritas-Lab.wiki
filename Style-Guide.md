@@ -51,3 +51,29 @@ a system value rather than a human-written label.
 + Minimum text size is 12px. Anything smaller fails readability requirements.
 
 ## Logo and Iconography
+Veritas Lab uses a two-component logo system. The VL monogram is a circular lettermark: the letters VL
+in a white circle, used wherever space is limited. The full logo lockup combines the VL circle, a green
+vertical divider line, and the Veritas Lab wordmark in white, all on a dark background. This lockup is the
+primary mark seen in the sidebar header and authentication pages.
+
+<img width="592" height="401" alt="image" src="https://github.com/user-attachments/assets/5dbefaa8-1338-42e7-9c06-97176c4dbb85" />
+
+### Where Each Mark Is Used
+
+The two marks serve different contexts. The VL circle monogram appears on login and register pages,
+where space is compact and the brand name is already stated on the adjacent dark panel. The full lockup
+is used everywhere a user is already logged in, anchoring the top of the sidebar.
+
+| Screen / Context | Mark | Placement |
+|---|---|---|
+| Login page | VL circle monogram | Top-left corner of the white login card, on a white background. |
+| Register page | VL circle monogram | Top-left corner of the white register card, on a white background. |
+| Login / Register dark panel | `Veritas Lab` wordmark | Centred on the dark decorative panel beside the login or register card. The panel colour is `#2b2b2b`. |
+| All authenticated pages | Full logo lockup | Top of the black vertical sidebar: VL circle + green divider + Veritas Lab wordmark. |
+| Browser tab / favicon | VL circle monogram | 16x16 or 32x32 favicon. Never use the full lockup at favicon size. |
+
+
+
+
+
+
