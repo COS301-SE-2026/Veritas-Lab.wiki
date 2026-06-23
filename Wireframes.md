@@ -212,8 +212,31 @@ button as the primary action on the right.
 
 # Navigation Flow
 
+## Login/Registration
+Users will begin on the Login page, where they are presented with the option to either sign in
+using their existing account or click “Sign Up” to go to the Registration page. On the Registration
+page, they can enter their information, and if successful, they will be routed back to the Login
+page, where they can log in and proceed to the Dashboard page.
 
+<img alt="Onboarding" src="https://github.com/user-attachments/assets/2d95361e-1580-47a5-8995-67cb373f5cae" />
 
+## Dashboard
+On the Dashboard page, normal users will only have the option to select a case, while
+investigators will have the option to create a new case. When an investigator clicks “New Case,”
+a modal will pop up with fields for creating a new case. After creating a case or clicking
+“Cancel,” the modal will close, and they will be returned to the Dashboard page.
 
+<img alt="Dashboard" src="https://github.com/user-attachments/assets/68a76436-82a7-4fc9-97de-ffa33f32b159" />
 
+## Case
+When a user selects a case, they will be taken to the Case page, where they can view case
+details and navigate the case tabs. A user can click “Upload Media,” which will open a modal
+with a field to upload files. They can then upload the media or click “Cancel” to close the modal
+and return to the Case page.
+
+<img alt="Case" src="https://github.com/user-attachments/assets/dfe5994a-1da1-4691-ae2e-d74d9ca8c6b8" />
+
+## Full Navigation Flow
+
+<img alt="Naviagation_Flow" src="https://github.com/user-attachments/assets/f3ee0c9b-ae9e-4d48-92ed-6906522db1b5" />
 
