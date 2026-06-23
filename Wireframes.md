@@ -61,5 +61,38 @@ An "Already have an account? Log in" link appears below the button.
 + If the entered email is already associated with an existing account, an inline error is shown: "An account with this email already exists."
 + All fields show inline validation errors on blur (when the user leaves a field), not just on form submission, to provide early feedback.
 
+## Dashboard - Normal User
+<img alt="Dashboard_-_Normal_User" src="https://github.com/user-attachments/assets/5f11757f-5adc-4755-9ee6-10c421a9353d" />
+
+### Component Placement
+The page uses a two-column layout with a fixed sidebar on the left and a main content area on
+the right. The sidebar contains the full Veritas Lab logo and wordmark at the very top. Below the
+logo are the navigation elements, which are vertically stacked icon-and-label navigation buttons
+occupying the middle portion of the sidebar. At the sidebar footer is the profile element,
+displaying the user's avatar and name. The main content area is dominated by a large
+dashboard card. At the top of this card is the page title and a subheading beneath it. Below the
+heading is the query bar, which contains a search bar on the left, a case slider in the middle,
+and a case filter dropdown on the right. Below the query bar, the case cards are arranged in a
+responsive grid that occupies the remaining space of the card.
+
+### User Interaction Points
++ Sidebar navigation buttons (navigate between system sections)
++ Profile element at the sidebar footer (opens profile/settings dropdown)
++ Search bar (filters case cards in real time)
++ Case slider (adjusts filtering by a numeric case attribute such as priority or date range)
++ Case filter dropdown (filters cases by predefined categories e.g. status, type)
++ Case cards (navigate to the full Case page on click)
+
+### Annotations
++ The sidebar is collapsible; when collapsed, navigation labels are hidden and only icons are visible, preserving screen space.
++ The profile element at the footer opens a dropdown menu with options for viewing the user profile and logging out.
++ The search bar filters case cards in real time as the user types, without requiring a form submission.
++ The case filter dropdown allows multi-select or single-select filtering; active filters are displayed as removable tags near the query bar.
++ Filter and search states persist during the session but reset on page reload.
++ Normal users have view-only access case cards are clickable for viewing but no create, edit, or delete actions are available.
++ If no cases match the current filter or search query, an empty state message is displayed in the card area (e.g., "No cases found.").
++ Case cards display a summary including case name, status badge, assigned investigator, and creation date.
+
+
 
 
