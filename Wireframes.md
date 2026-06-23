@@ -1,7 +1,7 @@
 ## Wireframes
 
 ### Login Page
-<img width="1440" height="1024" alt="Login_Page" src="https://github.com/user-attachments/assets/66dfb862-f6b6-40ba-b8d6-9ad45d7b74ca" />
+<img alt="Login_Page" src="https://github.com/user-attachments/assets/66dfb862-f6b6-40ba-b8d6-9ad45d7b74ca" />
 
 #### Component Placement
 The Veritas Lab logo is positioned at the top left of the page, with the text "Veritas Lab"
