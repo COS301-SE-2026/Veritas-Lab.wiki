@@ -72,6 +72,75 @@ is used everywhere a user is already logged in, anchoring the top of the sidebar
 | All authenticated pages | Full logo lockup | Top of the black vertical sidebar: VL circle + green divider + Veritas Lab wordmark. |
 | Browser tab / favicon | VL circle monogram | 16x16 or 32x32 favicon. Never use the full lockup at favicon size. |
 
+### VL Monogram
++ The VL monogram is a circular mark: the letters VL inside a white circle on a Black background and black on a White background.
++ Use it in the sidebar, navbar, browser tab favicon, and all compact UI contexts.
++ On dark surfaces (sidebar, black backgrounds): circle is white, VL text is black.
++ On white surfaces (auth page header): circle outline visible, VL text is black.
++ Minimum size: 24px diameter. Do not render smaller.
++ Do not distort, recolour, or add effects to the circle mark
+
+### Full Logo Lockup
++ The full lockup is: [VL circle] + [Veritas Lab wordmark in white], side by side on a dark background.
++ Always displayed on a dark (black) background. The dark surface is part of the lockup.
++ Used in the sidebar header, the top of login and register pages, and marketing material.
++ Minimum clear space on all sides: equal to the height of the VL circle.
++ Do not use the full lockup as a favicon or in any space-constrained navigation context.
++ Do not add decorative elements between the circle and the wordmark.
+
+### Icons
+All icons use the Lucide React library (lucide.dev). Consistent sizing: 16px for inline and label icons, 20px
+for action button icons, 24px for navigation bar items. Any custom icons must match Lucide's 1.5px stroke
+weight to maintain visual consistency.
+
++ Purely decorative icons must have aria-hidden='true'.
++ Icons that carry meaning must have an aria-label or be paired with a visible text label.
++ Never use an icon as the sole indicator of a state. Always pair with a text label
+
+## Design Principles
+Four principles govern every interface decision in Veritas Lab. They are not abstract ideals. Each one has
+a concrete, measurable expression in the components and guidelines that follow.
+
+### Consistency
+The interface behaves as if one person designed every screen.
++ Every colour comes from the four-colour palette. No one-off shades.
++ Every spacing value is a multiple of 4px. No arbitrary pixel values.
++ Button states, input borders, and badge colours are identical across every screen that uses them.
++ When two screens solve the same problem differently, one of them is wrong.
+
+### Simplicity
+Every element on screen earns its place. Nothing is added for decoration alone.
++ The four-colour palette is intentionally constrained. Resist adding colours.
++ No more than two font weights on any single screen.
++ Glassmorphic effects and background patterns are deferred until core screens are stable and reviewed.
++ If removing an element does not break anything, remove it.
+
+### Responsiveness
+The interface works correctly across the full target viewport range.
++ Primary target: analyst workstation at 1024px and above (12-column grid, 24px gutters).
++ The login and registration pages must also work at tablet widths (768px and above).
++ All layout uses a 12-column grid. Content never uses arbitrary positioning.
++ Spacing uses a 4px base unit. All padding, margin, and gap values are multiples of 4.
+
+### Accessibility
+Every analyst, regardless of ability, can complete their work without friction.
++ Sufficient colour contrast on all text and interactive elements (see Section 6).
++ All screens navigable by keyboard alone.
++ Colour is never the sole differentiator of a state. Every semantic colour is accompanied by a text label.
++ Form validation errors appear adjacent to the relevant field within 200ms, in plain language
+
+## UI Component Styling
+
+All components are built with Tailwind CSS using the team's own component library. The specifications
+below define the required visual states for each component type. A component that does not implement all
+its documented states is not complete.
+
+### Buttons
+
+<img width="638" height="203" alt="Screenshot 2026-06-23 182002" src="https://github.com/user-attachments/assets/23d549ba-a909-4978-bbe0-f41a31b1d3ba" />
+
+
+
 
 
 
