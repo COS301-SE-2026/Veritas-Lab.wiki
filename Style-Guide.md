@@ -136,9 +136,70 @@ below define the required visual states for each component type. A component tha
 its documented states is not complete.
 
 ### Buttons
-
+Eight states are required. Every state must be visually distinct.
 <img width="638" height="203" alt="Screenshot 2026-06-23 182002" src="https://github.com/user-attachments/assets/23d549ba-a909-4978-bbe0-f41a31b1d3ba" />
 
+| State | Background | Border | Text colour | Notes |
+|---|---|---|---|---|
+| default | `#3dbf79` | none | `#ffffff` | All positive confirmation actions |
+| hover | `#2a9a5e` | none | `#ffffff` | Darken on pointer enter |
+| active | `#259058` | none | `#ffffff` | Pressed / mousedown |
+| focused | `#3dbf79` | `#2a9a5e` 2px | `#ffffff` | Keyboard navigation ring |
+| disabled | `#d4f5e4` | `#c3c3c3` 0.5px | `#c3c3c3` | Action not yet available |
+| loading | `#3dbf79` | none | `#ffffff` | Spinner shown, clicks blocked |
+| danger | `#e53e3e` | none | `#ffffff` | Destructive actions, always confirm first |
+| ghost | transparent | `#3dbf79` 1.5px | `#3dbf79` | Cancel, back, secondary actions |
+
++ Minimum height 36px, minimum horizontal padding 12px, border radius 6px.
++ Never place two green primary buttons on the same screen.
++ The loading state must set aria-busy='true' and prevent click events.
++ Do not use disabled to hide a permission error. Explain why the action is unavailable.
+
+### Form Inputs
+<img width="1026" height="83" alt="image" src="https://github.com/user-attachments/assets/e04a2c0d-c7a6-47d0-8f31-8e735663a336" />
+
++ Default: white background, 1px Grey (#C3C3C3) border, placeholder at 60% opacity.
++ Focus: white background, 2px Green (#3dbf79) border. The green border is the sole focus indicator.
++ Error: white background, 2px Red (#e53e3e) border, plain-language error message directly below the field.
++ Success: white background, 1px Green (#3dbf79) border.
++ Validation feedback must appear within 200ms. Error messages use plain language: 'Email is required.' not 'ERR_EMPTY'.
++ Every input must have an associated visible label or aria-label. Placeholder text is not a label
+
+### Sidebar
+• The sidebar is a fixed vertical panel with a Black (#231f20) background.
+• The full logo lockup (VL circle + Veritas Lab) anchors the top of the sidebar.
+• Navigation items are listed vertically. The active item has a Green (#3dbf79) pill background with Black (#231f20) text, which provides stronger contrast against the green.
+• Inactive items use White text on the black sidebar background.
+• The user avatar and name sit at the bottom of the sidebar.
+• Text colour on the sidebar is always White (#ffffff) for inactive items. Active items use Black (#231f20) on the green pill.
+
+### Status and Confidence Badges
+<img width="970" height="52" alt="image" src="https://github.com/user-attachments/assets/5ec5103b-979a-419e-8499-98988ae99df1" />
+
+| Badge | Background | Used when | aria-label example |
+|---|---|---|---|
+| DEEPFAKE DETECTED | `#e53e3e` | Model confidence exceeds detection threshold | Analysis result: Deepfake Detected, 94% confidence |
+| INCONCLUSIVE | `#d97706` | Confidence falls within the uncertainty range | Analysis result: Inconclusive, confidence 42-58% |
+| AUTHENTIC | `#3dbf79` | Media verified as unmanipulated | Analysis result: Authentic, 97% confidence |
+| PROCESSING | `#2b6cb0` | Async analysis job is running | Analysis status: Processing, estimated 2 minutes remaining |
+
++ Badge text: uppercase, Inter Medium, 11px. Every badge has a text label since colour alone is not sufficient.
+
+### Evidence Cards
++ White background, 1px Grey border, drop shadow: 0 2px 8px rgba(35,31,32,0.08).
++ 6px Green top accent bar anchors the card visually.
++ Card title: Heading 3 style (Inter SemiBold 18px, Black). Metadata: Caption style (12px, grey).
++ Status badge in the bottom-left of the card footer. Maximum card width 480px.
+
+### Modals and Dialogs
++ White card on a semi-transparent Black overlay (rgba(35,31,32,0.6)).
++ Modal header: Black background, White title in Heading 3 style.
++ Destructive confirmation modals must show both a Danger (red) confirm button and a Ghost cancel button.
++ Overlay click must not close a destructive confirmation dialog. The user must make an explicit choice.
++ Maximum width 560px, maximum height 80vh with internal scroll.
++ Focus is trapped inside the modal while open. Closing returns focus to the trigger element
+
+## Accessibility
 
 
 
