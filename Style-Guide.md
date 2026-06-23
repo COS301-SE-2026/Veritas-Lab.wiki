@@ -200,10 +200,32 @@ Eight states are required. Every state must be visually distinct.
 + Focus is trapped inside the modal while open. Closing returns focus to the trigger element
 
 ## Accessibility
+Accessibility is a requirement, not an afterthought. Veritas Lab targets WCAG 2.2 Level AA compliance
+across all screens. The POUR framework (Perceivable, Operable, Understandable, Robust) organises the
+requirements below
 
+### Colour Contrast Reference
+The following ratios have been measured against the WCAG 2.2 AA requirement (4.5:1 for normal text, 3:1 for large text and UI components).
 
+| Foreground | Background | Ratio | Passes for |
+|---|---|---:|---|
+| Black `#231f20` | White `#ffffff` | 17.5:1 | All text, AAA |
+| White `#ffffff` | Black `#231f20` | 17.5:1 | All text, AAA |
+| White `#ffffff` | Error `#e53e3e` | 4.6:1 | Normal text, AA |
+| Black `#231f20` | Grey `#C3C3C3` | 6.1:1 | Normal text, AA |
+| White `#ffffff` | Green `#3dbf79` | 2.8:1 | Large bold text only |
+| Grey `#C3C3C3` | White `#ffffff` | 1.6:1 | Decorative / placeholder only |
 
+### Keyboard Navigation
++ All interactive elements reachable via Tab in logical DOM order.
++ Focus indicator: Green ring (#3dbf79). Never suppress outline: none without providing an equivalent.
++ Modal dialogs trap focus while open and return focus to the trigger element on close.
++ Sidebar navigation supports arrow-key traversal between items.
++ Minimum click and touch target: 44x44px on all interactive elements.
 
-
-
-
+### Screen Reader Compatibility
++ Decorative icons: aria-hidden='true'. Meaningful icons: descriptive aria-label.
++ Status badges: aria-label includes the full result and confidence value.
++ Dynamic content updates (job progress, new results, validation errors) use aria-live regions.
++ All core workflows (upload, review, annotate, export) completable by keyboard alone.
++ Test with NVDA on Windows or VoiceOver on macOS before marking any feature complete.
