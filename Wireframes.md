@@ -93,6 +93,47 @@ responsive grid that occupies the remaining space of the card.
 + If no cases match the current filter or search query, an empty state message is displayed in the card area (e.g., "No cases found.").
 + Case cards display a summary including case name, status badge, assigned investigator, and creation date.
 
+## Dashboard - Investigator
+<img alt="Dashboard_-_Investigator" src="https://github.com/user-attachments/assets/d78be09f-07b3-47cf-a66f-57c17fa2abae" />
+
+### Component Placement
+The layout mirrors the Normal User Dashboard with the following additions. Directly below the
+page title and subheading, and above the query bar, is a row of case status summary cards
+(e.g., Open, In Progress, Closed, Total) that span the width of the dashboard card. Each status
+card displays the status label and a numerical count. In the top right corner of the main content
+area, outside the dashboard card, is the "New Case" button. The query bar replaces the case
+slider with a case tab bar, allowing investigators to switch between grouped case views. The
+rest of the layout sidebar, profile, search, filter, and case grid is identical to the Normal User
+Dashboard.
+
+### User Interaction Points
++ Sidebar navigation buttons
++ Profile element at the sidebar footer
++ Case status summary cards (filter case list by selected status)
++ New Case button (opens the New Case modal)
++ Search bar
++ Case tab bar (switches between case groupings e.g. My Cases, All Cases, Archived)
++ Case filter dropdown
++ Case cards
+
+### Annotations
++ The "New Case" button is role-gated and only rendered for users with the Investigator role; it is completely hidden from Normal Users, not merely disabled.
++ Clicking a case status summary card filters the case list to show only cases matching that status; clicking the same card again clears the filter.
++ The case tab bar replaces the slider control from the Normal User view; the active tab is visually underlined or highlighted.
++ Investigators can view all cases in the system, while Normal Users only see cases they are associated with; this is enforced at the API level, not just the UI.
++ All other search, filter, and sidebar behaviours are identical to the Normal User Dashboard.
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
