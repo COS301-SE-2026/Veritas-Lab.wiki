@@ -150,7 +150,7 @@ Case" button on the right.
 + If case creation fails due to a server error, an error message is displayed inside the modal without closing it, allowing the user to retry.
 
 ## Case Page
-<img width="1440" height="1024" alt="Case_Page" src="https://github.com/user-attachments/assets/be845dcc-f45c-4e88-8dfb-d5be7fb7c7cc" />
+<img alt="Case_Page" src="https://github.com/user-attachments/assets/be845dcc-f45c-4e88-8dfb-d5be7fb7c7cc" />
 
 ### Component Placement
 The page retains the same sidebar layout as the Dashboard, the collapsible sidebar with logo,
@@ -179,6 +179,40 @@ card below it.
 + The Risk Assessment card displays a computed or manually assigned risk level for the case; it updates dynamically as new evidence is added and analysed.
 + The Case Details card displays read-only metadata: case ID, creation date, assigned investigator, and current status. These fields are not editable from this view.
 + If no evidence has been uploaded yet, the evidence grid displays an empty state prompt (e.g., "No evidence uploaded. Click 'Upload Media' to get started.") this prompt is only visible to Investigators.
+
+## Case Page - Upload Media Modal
+<img alt="Case_Page_Upload_Media" src="https://github.com/user-attachments/assets/0ed7f50f-b1bc-4694-8415-402ed611b9d2" />
+
+### Component Placement
+The modal is centered horizontally and vertically on the Case page. It renders as an overlay
+with the background dimmed and non-interactive. Inside the modal, the title "Upload Media"
+appears at the top. Below the title is the media dropbox, which occupies the majority of the
+modal's height and displays a dashed border with a cloud upload icon, the text "Drag and drop
+files here," and a secondary "Browse Files" link beneath it. When files are added, they are listed
+below the dropbox as file name entries with a remove icon beside each. At the bottom of the
+modal, two buttons are right-aligned the "Cancel" button on the left and the "Upload Media"
+button as the primary action on the right.
+
+### User Interaction Points
++ Media dropbox (drag-and-drop target for file upload)
++ Browse Files link (opens the system file picker)
++ Individual file remove icons (removes a queued file before uploading)
++ Cancel button (dismisses modal without uploading)
++ Upload Media button (submits selected files for upload)
+
+### Annotations
++ The modal renders as a full-page overlay; the background is dimmed and non-interactive while it is open.
++ The dropbox accepts both drag-and-drop and click-to-browse file selection methods; the two interaction methods produce the same outcome.
++ Multiple files can be queued in a single modal session; each queued file appears as a list item with its name, size, and a remove icon.
++ The "Upload Media" button is disabled until at least one valid file has been added to the queue.
++ Clicking "Cancel" or clicking outside the modal dismisses it without uploading any queued files. The queue is not preserved if the modal is reopened.
++ During upload, a progress indicator (e.g., a progress bar or spinner) is shown per file or for the batch. The "Upload Media" and "Cancel" buttons are disabled during active upload to prevent duplicate submissions.
++ On successful upload, the modal closes automatically and the newly uploaded evidence items appear in the evidence grid on the Case page without a full page reload.
++ If one or more files fail to upload, the modal remains open and displays per-file error messages, allowing the user to retry or remove the failed files.
+
+# Navigation Flow
+
+
 
 
 
