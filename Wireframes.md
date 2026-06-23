@@ -123,16 +123,62 @@ Dashboard.
 + Investigators can view all cases in the system, while Normal Users only see cases they are associated with; this is enforced at the API level, not just the UI.
 + All other search, filter, and sidebar behaviours are identical to the Normal User Dashboard.
 
+## Dashboard - New Case Modal
+<img alt="Dashboard_-_Investigator_-_New_Case" src="https://github.com/user-attachments/assets/85d534c0-5d0e-4f9f-83b4-03a8824c421d" />
 
+### Component Placement
+The modal is centered both horizontally and vertically on the page. It renders as an overlay
+above the dimmed dashboard background. Inside the modal, the title "Create New Case" or
+equivalent appears at the top. Below the title is the Case Title label and its single-line input field.
+Beneath that is the Description label and its multi-line textarea input. At the bottom of the modal,
+two buttons are aligned to the right, the "Cancel" button on the left and the primary "Create
+Case" button on the right.
 
+### User Interaction Points
++ Case Title input field (single-line text)
++ Description textarea (multi-line text)
++ Cancel button (dismisses modal without saving)
++ Create Case button (submits form and creates the case)
 
+### Annotations
++ The modal renders as a full-page overlay; the background content is dimmed and entirely non-interactive while the modal is open.
++ The "Create Case" button is disabled until both the Case Title and Description fields contain input.
++ The Case Title field has a character limit (e.g., 100 characters); a character counter displayed below the field shows remaining characters.
++ The Description text area has a recommended maximum length; a soft warning appears if the user approaches it.
++ Clicking "Cancel" or clicking anywhere outside the modal boundary closes it without saving any entered data. Entered data is not preserved if the modal is reopened.
++ On successful case creation, the modal closes, a success toast notification appears, and the newly created case is inserted at the top of the case list on the Dashboard.
++ If case creation fails due to a server error, an error message is displayed inside the modal without closing it, allowing the user to retry.
 
+## Case Page
+<img width="1440" height="1024" alt="Case_Page" src="https://github.com/user-attachments/assets/be845dcc-f45c-4e88-8dfb-d5be7fb7c7cc" />
 
+### Component Placement
+The page retains the same sidebar layout as the Dashboard, the collapsible sidebar with logo,
+navigation, and profile footer on the left. The main content area on the right is divided into a
+header, a tab bar, and a two-column content section. The header spans the full width of the
+main area: on the left is the case name as the primary heading with the case description below
+it; on the right is the "Upload Media" button. Directly below the header is the tab bar, which
+spans the full width of the content area and provides navigation between the case's
+sub-sections. Below the tab bar, the layout splits into two columns: the larger left column
+contains the evidence grid, which is a responsive grid of evidence cards. The narrower right
+column contains two stacked cards: the Risk Assessment card at the top and the Case Details
+card below it.
 
+### User Interaction Points
++ Sidebar navigation buttons
++ Profile element at the sidebar footer
++ Upload Media button (opens Upload Media modal)
++ Case tab bar (switches between case sub-sections e.g. Evidence, Analysis, Details, Audit Log)
++ Evidence cards (opens a detail view or preview of the selected media item)
 
-
-
-
+### Annotations
++ The "Upload Media" button is role-gated and only visible to Investigators; it is hidden entirely from Normal Users.
++ The active tab in the tab bar is visually distinguished (e.g., underlined, filled background); navigating between tabs does not trigger a full page reload.
++ Evidence cards in the grid display a thumbnail preview, file name, file type tag, and upload timestamp. Clicking a card opens a detail/preview view of the media item.
++ The evidence grid is scrollable when the number of uploaded files exceeds the visible area; the right column (Risk Assessment and Case Details) remains fixed while the grid scrolls.
++ The Risk Assessment card displays a computed or manually assigned risk level for the case; it updates dynamically as new evidence is added and analysed.
++ The Case Details card displays read-only metadata: case ID, creation date, assigned investigator, and current status. These fields are not editable from this view.
++ If no evidence has been uploaded yet, the evidence grid displays an empty state prompt (e.g., "No evidence uploaded. Click 'Upload Media' to get started.") this prompt is only visible to Investigators.
 
 
 
