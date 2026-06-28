@@ -82,5 +82,15 @@ This contains information that is needed for services related to cases.
 
 There is enforce uniqueness with the combination of the ImageId and CaseId since there can not be two images that are the same in one case.
 
-
 ***
+
+### Comments
+This holds the comments left from case reviews
+
+| Column | Type | Description |
+| :--- | :---: | :--- |
+| CommentID | BIGINT | A serial primary key. |
+| CaseId | UUID | Foreign key that links to the case table |
+| Username | varchar(100) | The username of the individual who wrote the comment|
+| Comment | Text | The comment |
+| CommentTimestamp | TIMESTAMPTZ | The timestamp saying when comment was created|
