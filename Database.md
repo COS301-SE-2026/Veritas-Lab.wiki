@@ -48,7 +48,6 @@ This contains information that is needed for services related to cases.
 | Column | Type | Description |
 | :--- | :---: | :--- |
 | CaseId | UUID | Unique identifier |
-| CaseReviews | JSONB | Structured data for the reviews |
 | CaseName | VARCHAR(255) | Name of case |
 | CaseCreator | VARCHAR(100) | Name of creator |
 | CaseClosed | Boolean | true or false to show if case solved |
