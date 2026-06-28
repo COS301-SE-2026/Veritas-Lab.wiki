@@ -50,6 +50,7 @@ This contains information that is needed for services related to cases.
 | CaseId | UUID | Unique identifier |
 | CaseName | VARCHAR(255) | Name of case |
 | CaseCreator | VARCHAR(100) | Name of creator |
+| CaseDescription | TEXT | The description of the case |
 | CaseClosed | Boolean | true or false to show if case solved |
 | CaseCreationDate | TIMESTAMPTZ | Timestamp of creation |
  
@@ -94,3 +95,5 @@ This holds the comments left from case reviews
 | Username | varchar(100) | The username of the individual who wrote the comment|
 | Comment | Text | The comment |
 | CommentTimestamp | TIMESTAMPTZ | The timestamp saying when comment was created|
+
+***
