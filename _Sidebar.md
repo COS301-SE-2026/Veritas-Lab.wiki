@@ -2,8 +2,9 @@
 
 ## [[Home]]
 
-## SRS
+## Demo 1
 
+### SRS
 1. [[User Stories]]
 1. [[Use Cases]]
 1. [[Use Case Diagrams]]
@@ -15,6 +16,9 @@
 1. [[Architecture Diagram]]
 1. [[Domain Model]]
 
+### [[Style Guide]]
+### [[Wireframes]]
+
+## Demo 2
+
 ## [[Database]]
-## [[Style Guide]]
-## [[Wireframes]]
