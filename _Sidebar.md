@@ -13,7 +13,7 @@
 1. [[Quality Requirements]]
 1. [[Constraints]]
 1. [[Technologies Required]]
-1. [[Architecture Diagram Demo 1||Architecture Diagram]]
+1. [[Architecture Diagram Demo 1| Architecture Diagram]]
 1. [[Domain Model]]
 
 ### [[Style Guide]]
