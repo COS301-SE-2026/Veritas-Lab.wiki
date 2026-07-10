@@ -10,9 +10,9 @@
 1. [[Use Case Diagrams]]
 1. [[Functional Requirements]]
 1. [[API Service Contracts]]
-1. [[Quality Requirements]]
-1. [[Constraints]]
-1. [[Technologies Required]]
+1. [[Quality Requirements | Quality Requirements Demo 1]]
+1. [[Constraints | Constraints Demo 1]]
+1. [[Technologies Required | Technologies Required Demo 1]]
 1. [[Architecture Diagram | Architecture Diagram Demo 1]]
 1. [[Domain Model]]
 
