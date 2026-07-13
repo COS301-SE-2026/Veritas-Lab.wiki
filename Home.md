@@ -14,7 +14,7 @@ Veritas Lab is a platform designed to analyze and verify the authenticity of dig
 
 | Resources | Description |
 |-----------|-------------|
-| [[Functional Requirements | Functional Requirements Demo 1]] | Requirements of the system |
+| [[Functional Requirements \| Functional Requirements Demo 1]] | Requirements of the system |
 
 </div>
 <br/>
