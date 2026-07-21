@@ -64,6 +64,7 @@ This contains information that is needed for services related to cases.
 | MediaId | UUID | Unique identifier. |
 | MediaType | UUID | Referencing Mediatype table |
 | MediaUploadDate | TIMESTAMPTZ | Timestamp of media uploaded. |
+| MediaAnnotations | JSONB | The annotations that are overlayed onto the images by investigators |
 | MediaHash | VARCHAR(255) | Hash value for the uploaded media. |
 
 ***
