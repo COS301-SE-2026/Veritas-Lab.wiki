@@ -35,7 +35,7 @@
 1.  [[Deployment|]]
 
 ### [[ Style Guide| ]]
-### [[Coding Standards Document| ]]
+### [[Coding Standards Document| Coding Standards Demo2 ]]
 ### [[ User Manual Document| ]]
 ### [[Testing Policy Document|]]
 ## [[Database]]
