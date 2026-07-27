@@ -25,6 +25,8 @@
 
 ## Naming Conventions
 
-Variable: snake case 
- with the regular expression ^[a-z_][a-z0-9_]*$.
+Variable: snake case.
+ 
+with the regular expression ^[a-z_][a-z0-9_]*$.
+
 Classes: camel case
