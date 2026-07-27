@@ -8,7 +8,7 @@
 ## File structure
 
 Backend/
-├── app/
+<div>├── app/ </div>
 |   ├── api/        #fastapi routers
 |   ├── core/       #cross cutting concerns that all modules require handled here (config.py, security.py etc...)
 |   ├── database/   #everything for the PostgreSQL
