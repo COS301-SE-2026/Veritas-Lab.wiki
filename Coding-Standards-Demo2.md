@@ -6,7 +6,8 @@
 ----
 # Backend
 ## File structure
-- Backend/
+
+Backend/
 ├── app/
 |   ├── api/        #fastapi routers
 |   ├── core/       #cross cutting concerns that all modules require handled here (config.py, security.py etc...)
@@ -21,7 +22,9 @@
 ├── docker-entrypoint.sh
 ├── init_db.py   # A script to initialise the first user that go into the database using the .env
 └── .dockerignore
+
 ## Naming Conventions
+
 Variable: snake case 
  with the regular expression ^[a-z_][a-z0-9_]*$.
 Classes: camel case
