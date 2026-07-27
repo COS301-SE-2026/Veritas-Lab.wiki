@@ -23,6 +23,7 @@
 + Investigator: "I want to use analysis tools on uploaded media to inspect evidence in more detail."
 + Investigator: "I want to submit a case so that it can be analysed and reported on."
 + Investigator: "I want to review the generated report so that I can check the findings before finalising it."
++ Investigator: "I want to close cases which have been completed."  
 
 ### Admin
 + Admin: "I want to search for users by email or user ID so that I can quickly find a specific user account."
