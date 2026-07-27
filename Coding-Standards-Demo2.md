@@ -7,7 +7,7 @@
 # Backend
 ## File structure
 
-<span> Backend/ </span><br>
+<span>Backend/ </span><br>
 <span>├── app/ </span><br>
 <span>|   ├── api/        #fastapi routers </span><br>
 <span>|   ├── core/       #cross cutting concerns that all modules require handled here (config.py, security.py etc...)</span><br>
@@ -17,7 +17,7 @@
 <span>|   ├── tests/      #pyTest suite</span><br>
 <span>|   └── auth/       #authorization logic here</span><br>
 <span>├── requirements/</span><br>
-<span>|  └── base.txt</span><br>
+<span>| └── base.txt</span><br>
 <span>├── DockerFile</span><br>
 <span>├── docker-entrypoint.sh</span><br>
 <span>├── init_db.py   # A script to initialise the first user that go into the database using the .env</span><br>
