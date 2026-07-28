@@ -8,7 +8,7 @@ Technology | Use | Justification
 |PostgreSQL|Relational Database|PostgreSQL was selected because it is familiar to the development team and is a reliable RDBMS (Relational Database Management System). It supports structured data, relationships, contraints and JSONB. It suites our systems needs for storing Users, Cases, Reports and Comments. It is open source which supports our requirement of prioritising open source/free software and technologies.|
 |Cloudflare R2|Object Storage|Clouflare R2 was selected to provide scalable object storage for the uploaded media files (Images, PDFs, Videos, etc.). Its S3 compatible APIs also integrate seamlessly with Python libraries. Its free-tier supports our requirement for prioritizing free/open source software and technologies.|
 |PyTorch|Machine Learning|PyTorch was selected for the development of classification models for the various media files supported by the system. Being a Python library, it integrates seamlessly with the Backend. It supports and simplifies neural networks and media processing. PyTorch is open source which supports our requirement of prioritising open source/free software and technologes.|
-|Docker|Containerisation and Deployment||
+|Docker|Containerisation and Deployment|Docker was selected for the teams familiarity with it and the consistent, isolated environment it provides for the system. Containerism helps solve environment specific config issues. Docker is also a popular software for deployment and allows the team to deploy consistently for development and production. Docker is also a free software which supports our requirement to prioritise free/open source software and technologies.|
 |Jest||
 |PyTest||
 |PlayWright||
