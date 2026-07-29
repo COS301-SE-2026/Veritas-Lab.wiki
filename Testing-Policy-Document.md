@@ -4,15 +4,22 @@
 
 #### PyTest:
 Pytest was chosen as the Backend testing framework for the following reasons:
-+ PyTest integrates well with Python and FastAPI, which is what the Backend of the project is built on.
++ PyTest integrates well with Python and FastAPI, which are used to develop the Backend of the project.
 + PyTest is relatively simple and easy to use.
-+ PyTest cov allows us to reach the 85% testing coverage we desire as per the Non-Functional Requirements (Reliability).
++ PyTest-cov allows the team to measure coverage and work towards the 85% coverage functional requirement.
 
 #### Jest
 Jest was chosen as the Frontend testing framework for the following reasons:
 + The team is familiar with Jest.
-+ 
++ Jest integrates well with JavaScript/TypeScript and React-based applications.
++ Jest provides support for mocking, assertions and automated unit testing.
++ Jest allows the Frontend components and logic to be tested independently.
 
 #### Playwright
+Playwright was chosen as the End-to-End testing framework for the following reasons:
++ Playwright supports automated testing of complete user workflows through the applications.
++ Playwright can test interactions between the Frontend and Backend, making it suitable for validating system integration.
++ Playwright supports multiple browsers, allowing the application to be tested across different browser environments.
++ Playwright integrates well with GitHub Actions, allowing End-to-End tests to be executed automatically as part of the CI pipeline.
 
 
