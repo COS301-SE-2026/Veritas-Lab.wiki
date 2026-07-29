@@ -24,7 +24,7 @@
 ### SRS 
 1.  [[Introduction |]]
 1.  [[User Stories |]]
-1.  [[Use Cases]]
+1.  [[Use Case Diagrams]]
 1.  [[Functional Requirements|]]
 1.  [[Non-Functional Requirements|]]
 1.  [[Domain Model|]]
