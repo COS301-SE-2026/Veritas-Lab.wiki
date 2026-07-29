@@ -139,7 +139,7 @@ status code: 200
 application/json
 ```
 {
-	"status":"success",
+	"status": "success",
 	"users": user[]
 }
 ```
@@ -179,8 +179,8 @@ status code: 200
 application/json
 ```
 {
-"status":"success",
-"message": f"User role updated to {new_role} successfully"
+"status": "success",
+"message": "User role updated to {new_role} successfully"
 }
 ```
 {new_role} is the new role of the individual
@@ -190,7 +190,7 @@ status code: 403
 
 ```
 {
-	"status":"error",
+	"status": "error",
 	"message": "User unauthorized"
 }
 ```
@@ -228,7 +228,7 @@ status code: 403
 
 ```
 {
-	"status":"error",
+	"status": "error",
 	"message": "User unauthorized"
 }
 ```
@@ -261,7 +261,7 @@ application/json
 or
 ```
 {
-"status":"success",
+"status": "success",
 "message": "Token refreshed"
 }
 ```
