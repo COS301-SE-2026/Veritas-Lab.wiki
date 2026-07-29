@@ -25,8 +25,29 @@
 
 ## Naming Conventions
 
-Variable: snake case.
+- Variable: Are up to the developer.
  
-with the regular expression ^[a-z_][a-z0-9_]*$.
+- Functions: Are to match the regular expression ^[a-z_][a-z0-9_]*$.  // Which is just snake case
 
-Classes: camel case
+- Classes: camel case
+
+## Formatting
+
+If a method has three or more parameter than the parameters are to start on a new line. e.g:
+```
+func(
+ parameter1,
+ parameter2,
+ parameter3,
+ parameter3
+)
+```
+If the developer uses json the same rules apply.
+If the developer uses the HTTPresponse and HTTPException they must be formatted like:
+```
+raise HTTPException(
+    status_code=400,
+    detail="Could not verify PDF security. File rejected."
+)  
+```
+The indents are tabs not spaces.
