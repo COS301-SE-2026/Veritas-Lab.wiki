@@ -1,8 +1,25 @@
 ## Use Case Diagrams
-<img width="647" height="351" alt="User_2" src="https://github.com/user-attachments/assets/b6798345-88d9-4976-aa0c-fe39ff62a2fb" />
-<img width="647" height="358" alt="User_1" src="https://github.com/user-attachments/assets/73957d60-8f2c-45b5-b54d-a14289fcb9d9" />
-<img width="646" height="367" alt="Investigator_2" src="https://github.com/user-attachments/assets/51d9bc84-aa03-4b27-aa43-3caf6da403c4" />
-<img width="643" height="266" alt="Admin" src="https://github.com/user-attachments/assets/ca3c2366-230b-4d8c-9919-c42aae8b3192" />
-<img width="645" height="625" alt="Investigator" src="https://github.com/user-attachments/assets/02ed9613-6227-4582-918a-0b2b4c3e7525" />
-<img width="657" height="363" alt="User_4" src="https://github.com/user-attachments/assets/ea07259e-4d68-480f-bfb6-e8ea1c229a2a" />
-<img width="613" height="233" alt="User_3" src="https://github.com/user-attachments/assets/124e71a0-7e55-4e5b-829e-fa08c114be04" />
+
+### Comments
+<img width="464" height="272" alt="Comments" src="https://github.com/user-attachments/assets/c88eb4cc-fc36-4d5e-9c77-66157ae3d44b" />
+
+### Browse Cases
+<img width="524" height="312" alt="Browse_Cases" src="https://github.com/user-attachments/assets/ed8e885f-c091-4ee9-8deb-6ff071ff6dfe" />
+
+### Report Generation
+<img width="647" height="358" alt="user-report" src="https://github.com/user-attachments/assets/8635c4ab-83fb-4274-b2da-741698949a63" />
+
+### Profile Management
+<img width="613" height="233" alt="profile_management" src="https://github.com/user-attachments/assets/fb81f8b1-3eab-4a34-8047-9082a383dd3b" />
+
+### Authentication
+<img width="657" height="363" alt="auth" src="https://github.com/user-attachments/assets/826bed5d-9247-479e-9e30-832389269b1e" />
+
+### Workbench
+<img width="408" height="352" alt="Workbench" src="https://github.com/user-attachments/assets/19676d1a-3484-46ac-b6b4-aa32036a21ae" />
+
+### Case Management
+<img width="417" height="392" alt="Manage_Cases" src="https://github.com/user-attachments/assets/a072a7d3-7584-406e-b4ba-0d843c286a23" />
+
+### User Management (Admin Functionality)
+<img width="403" height="252" alt="Manage_Users" src="https://github.com/user-attachments/assets/2837f8ec-1322-4140-9f14-97e5135c43e1" />
