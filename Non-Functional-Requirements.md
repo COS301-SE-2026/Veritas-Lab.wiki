@@ -4,7 +4,7 @@
 + Passwords are hashed and salted using bcrypt.
 + Sensitive information should not be transmitted using URL query parameters.
 + Role based access to ensure only authorised users can access confidential information.
-+ JWT tokens for authorisation
++ JWT tokens for authorisation.
 
 ### Reliability:
 + A "Good" Reliability rating or higher should be maintained on GitHub Security and Quality.
@@ -17,5 +17,5 @@
 + A rating of 80% or higher on Google Lighthouse.
 
 ### Availability: 
-+ An action should be setup to consistently ping the backend deployment to check if it is live.
++ A GitHub action should periodically ping the system to every hour to verify its availability.
 
