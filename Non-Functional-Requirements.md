@@ -1,10 +1,10 @@
 ## Non-Functional Requirements
 
-### Scalability:
-
 ### Security:
 + Passwords are hashed and salted using bcrypt.
-+ An 'A' rating in Security for SonarQube is adheared to.
++ POST is used over GET to improve security.
++ Role based access to ensure only authorised users can access confidential information.
++ JWT tokens for authorisation
 
 ### Reliability:
 + A "Good" Reliability rating or higher on GitHub Security and Quality.
