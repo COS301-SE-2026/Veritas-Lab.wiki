@@ -27,6 +27,15 @@ Demo 1
 | [Wireframes Figma](https://github.com/COS301-SE-2026/Veritas-Lab/blob/dev/Docs/Demo_1/Veritas-Labs_WireframesDemo1.fig) | Wireframes Figma File |
 
 </div>
+<div align="center">
+Demo 2
+
+| Resources | Description |
+|-----------|-------------|
+|||
+
+</div>
+</div>
 <br/>
 
 
