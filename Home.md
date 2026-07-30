@@ -21,10 +21,10 @@ Demo 1
 
 | Resources | Description |
 |-----------|-------------|
-| [SRS Document](https://github.com/COS301-SE-2026/Veritas-Lab/blob/dev/Docs/Demo_1/Veritas-Labs_SRS.pdf) | System Requirement Specification |
-| [Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/dev/Docs/Demo_1/Veritas-Labs_BrandStyleGuide.pdf) | Brand Style Guide |
-| [Wireframes Doc](https://github.com/COS301-SE-2026/Veritas-Lab/blob/dev/Docs/Demo_1/Veritas-Labs_WireframesDoc.pdf) | Wireframes Design Document |
-| [Wireframes Figma](https://github.com/COS301-SE-2026/Veritas-Lab/blob/dev/Docs/Demo_1/Veritas-Labs_WireframesDemo1.fig) | Wireframes Figma File |
+| [SRS Document](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_1/Veritas-Labs_SRS.pdf) | System Requirement Specification |
+| [Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_1/Veritas-Labs_BrandStyleGuide.pdf) | Brand Style Guide |
+| [Wireframes Doc](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_1/Veritas-Labs_WireframesDoc.pdf) | Wireframes Design Document |
+| [Wireframes Figma](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_1/Veritas-Labs_WireframesDemo1.fig) | Wireframes Figma File |
 
 </div>
 <div align="center">
