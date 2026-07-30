@@ -112,13 +112,9 @@ Demo 2
 </tr>
 
 <tr>
-    <td style="vertical-align: middle; text-align: center; border: none;">
-      <img src="" alt="Keegan Lewis" style="width: 100%; border-radius: 8px;">
-    </td>
     <td style="vertical-align: top; padding: 15px; border: none;">
       <h3 style="margin-top: 0; margin-bottom: 5px;">Keegan Lewis</h3>
       <h4 style="margin-top: 0; margin-bottom: 15px; color: #555;">Data Engineer, AI Engineer</h4>
-      <p>Add some info about yourself</p>
     </td>
     <td style="vertical-align: middle; text-align: center; padding: 15px; border: none;">
       <a href="https://github.com/Keegan-l-star" style="text-decoration: none; margin-right: 10px; display: inline-block;">
@@ -131,13 +127,9 @@ Demo 2
 </tr>
 
 <tr>
-    <td style="vertical-align: middle; text-align: center; border: none;">
-      <img src="" alt="Tshepiso Makalana" style="width: 100%; border-radius: 8px;">
-    </td>
     <td style="vertical-align: top; padding: 15px; border: none;">
       <h3 style="margin-top: 0; margin-bottom: 5px;">Tshepiso Makalana</h3>
       <h4 style="margin-top: 0; margin-bottom: 15px; color: #555;">Data Engineer, AI Engineer</h4>
-      <p>Add some info about yourself</p>
     </td>
     <td style="vertical-align: middle; text-align: center; padding: 15px; border: none;">
       <a href="https://github.com/CodeMakelana" style="text-decoration: none; margin-right: 10px; display: inline-block;">
@@ -148,7 +140,6 @@ Demo 2
       </a>
     </td>
 </tr>
-
 </table>
 
 </div>
