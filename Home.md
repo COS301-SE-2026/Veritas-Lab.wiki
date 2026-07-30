@@ -32,9 +32,11 @@ Demo 2
 
 | Resources | Description |
 |-----------|-------------|
-|[User Manual](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)| The user manual|
 |[SRS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-Demo-2)| Introduction to the SRS Doc|
 |[SAS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-SAS-DEMO-2)| Introduction to the SAS Doc|
+|[Brand Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Style-Guide-Demo-2)| Brand style guide|
+|[Coding Standard Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Coding-Standards-Demo2)| Coding Standard Doc|
+|[User Manual](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)| The user manual|
 
 </div>
 </div>
