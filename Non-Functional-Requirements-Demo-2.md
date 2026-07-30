@@ -13,7 +13,7 @@
 + NF3.2: All new features should pass automated regression testing to ensure that past code is not affected by the new changes.
 
 ### NF4: Accessibility requirements
-+ NF4.1: Each page should have a rating of 80% or higher on Google Lighthouse 
++ NF4.1: Each page should have a rating of 80% or higher on Google Lighthouse for accessibility. 
 + NF4.2: The component's colour scheme has to follow the WCAG standards .
 
 ### NF5: Availability requirements 
