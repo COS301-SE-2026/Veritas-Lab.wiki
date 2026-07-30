@@ -27,6 +27,7 @@ The team was limited to $50/month and had to prioritise open-source software.
 |NF3.1: New features should be developed and put onto dev within 3 days.| The 3-layer architecture allows for changes to be made within the different layers without having the other layers being affected due to tight coupling |
 |NF4.1: Each page should have a rating of 80% or higher on Google Lighthouse for accessibility.| Since we are using a 3-layer architecture the presentation layer can have changes without affect the raw business logic therefore the pages can be changed until the requirements are met without breaking the other layers|
 |NF5.1: A health check should periodically ping the system every hour to verify its availability and that it is healthy.| With the 3-layer architecture being separated concerns the layers health are separate and can be replicated if they fail| 
-  [[Technology Requirements| Technology Requirements Demo 2]]
+
+# [[Technology Requirements| Technology Requirements Demo 2]]
 
 
