@@ -15,3 +15,6 @@
 **UC13:** An Investigator can use the provided analysis tools to analyse the media in the case.  
 **UC14:** An Admin can search for users by email or user ID.  
 **UC15:** An Admin can alter the role of a user.  
+
+# [[Use Case Diagrams| Use Case Diagrams Demo 2]]
+
