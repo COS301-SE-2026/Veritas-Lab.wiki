@@ -31,7 +31,7 @@ End-to-End Tests should be written for each use case and must pass before mergin
 
 ### Environments:
 #### Development
-There is a testing environment based on the Dev branch which is available to engineers only.
+There is a testing environment available to engineers only.
 
 #### Production
-The production is automatically deployed from the main branch.
+The production is automatically deployed.
