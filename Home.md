@@ -82,13 +82,9 @@ Demo 2
 </tr>
 
 <tr>
-    <td style="vertical-align: middle; text-align: center; border: none;">
-      <img src="" alt="Mulondi Makhado" style="width: 100%; border-radius: 8px;">
-    </td>
     <td style="vertical-align: top; padding: 15px; border: none;">
       <h3 style="margin-top: 0; margin-bottom: 5px;">Mulondi Makhado</h3>
       <h4 style="margin-top: 0; margin-bottom: 15px; color: #555;">UI Designer, Full Stack Engineer</h4>
-      <p>Add some info about yourself</p>
     </td>
     <td style="vertical-align: middle; text-align: center; padding: 15px; border: none;">
       <a href="https://github.com/Mulondi-25" style="text-decoration: none; margin-right: 10px; display: inline-block;">
@@ -101,13 +97,9 @@ Demo 2
 </tr>
 
 <tr>
-    <td style="vertical-align: middle; text-align: center; border: none;">
-      <img src="" alt="Arran Lamond" style="width: 100%; border-radius: 8px;">
-    </td>
     <td style="vertical-align: top; padding: 15px; border: none;">
       <h3 style="margin-top: 0; margin-bottom: 5px;">Arran Lamond</h3>
       <h4 style="margin-top: 0; margin-bottom: 15px; color: #555;">Full Stack Engineer</h4>
-      <p>Add some info about yourself</p>
     </td>
     <td style="vertical-align: middle; text-align: center; padding: 15px; border: none;">
       <a href="https://github.com/ArranTuksUni" style="text-decoration: none; margin-right: 10px; display: inline-block;">
