@@ -17,5 +17,12 @@ The team was limited to $50/month and had to prioritise open-source software.
 
 <img width="989" height="1420" alt="Architecture" src="https://github.com/user-attachments/assets/d1f1c10d-f3d0-471f-9f80-7cab4c91911e" />
 
+## Mapping Quality Requirements to Architectural Decisions
+
+| Quality Requirement| Architectural Decision |  
+|----|----|
+|  NF1.2: Role based access to ensure only authorised users can access sensitive information.  |  We use JWT to pass the role of the user to the backend where it is validated and then the endpoint checks if the user if authorised to use it |
+
+#  [[Technology Requirements| Technology Requirements Demo 2]]
 
 
