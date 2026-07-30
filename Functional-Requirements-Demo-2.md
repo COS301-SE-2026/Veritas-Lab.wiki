@@ -42,4 +42,4 @@ R8: Admin-User Management
     R8.3: An admin can delete a user
 </pre>
 
-# [[Non-Functional Requirements| Non-Functional Requirements Demo 2]]
+# [[Domain Model| Domain Model Demo 2]]
