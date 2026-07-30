@@ -67,13 +67,9 @@ Demo 2
 
 <table style="margin: 0 auto 20px; border-collapse: collapse;">
 <tr>
-    <td style="vertical-align: middle; text-align: center; border: none;">
-      <img src="" alt="Byron Pillay" style="width: 100%; border-radius: 8px;">
-    </td>
     <td style="vertical-align: top; padding: 15px; border: none;">
       <h3 style="margin-top: 0; margin-bottom: 5px;">Byron Pillay</h3>
       <h4 style="margin-top: 0; margin-bottom: 15px; color: #555;">Product Manager, Full Stack Engineer</h4>
-      <p>Add some info about yourself</p>
     </td>
     <td style="vertical-align: middle; text-align: center; padding: 15px; border: none;">
       <a href="https://github.com/BPillay27" style="text-decoration: none; margin-right: 10px; display: inline-block;">
