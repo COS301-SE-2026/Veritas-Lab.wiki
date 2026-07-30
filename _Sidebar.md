@@ -38,7 +38,7 @@
 
 ### [[ Style Guide| Style Guide Demo 2 ]]
 ### [[Coding Standards Document| Coding Standards Demo2 ]]
-### [[ User Manual Document|(https://github.com/COS301-SE-2026/Veritas-Lab/tree/dev/Docs/Demo_2)]]
+### [[ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/tree/dev/Docs/Demo_2)]
 ### [[Testing Policy Document| Testing Policy Document Demo 2]]
 
 ----
