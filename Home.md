@@ -34,7 +34,7 @@ Demo 2
 |-----------|-------------|
 |[SRS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-Demo-2)| Introduction to the SRS Doc|
 |[SAS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-SAS-DEMO-2)| Introduction to the SAS Doc|
-|[Style Guide] (https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/Veritas-Labs_BrandStyleGuide_Demo2.pdf)| Brand style guide|
+|[Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/Veritas-Labs_BrandStyleGuide_Demo2.pdf)| Brand style guide|
 |[Coding Standard Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Coding-Standards-Demo2)| Coding Standard Doc|
 |[User Manual](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)| The User Manual|
 |[Testing Policy](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Testing-Policy-Document-Demo-2)| Testing Policy Doc|
