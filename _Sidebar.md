@@ -22,12 +22,12 @@
 ----
 ## Demo 2
 ### SRS 
-1.  [[Introduction |]]
-1.  [[User Stories |]]
-1.  [[Use Case Diagrams]]
-1.  [[Functional Requirements|]]
-1.  [[Non-Functional Requirements|]]
-1.  [[Domain Model|]]
+1.  [[Introduction | Introduction Demo 2]]
+1.  [[User Stories | User Stories Demo 2]]
+1.  [[Use Case Diagrams| Use Case Diagrams Demo 2]]
+1.  [[Functional Requirements| Functional Requirements Demo 2]]
+1.  [[Non-Functional Requirements| Non-Functional Requirements Demo 2]]
+1.  [[Domain Model| Domain Model Demo 2]]
 
 ### SAS
 1.  [[Introduction| Introduction SAS DEMO 2]]
