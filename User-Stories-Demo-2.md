@@ -29,3 +29,5 @@
 + Admin: "I want to search for users by email or user ID so that I can quickly find a specific user account."
 + Admin: "I want to modify a user’s access permissions so that I can control what the user is allowed to do in the system."
 + Admin: "I want role-based access control to be enforced so that only authorised users can perform restricted actions."
+
+# [[Functional Requirements| Functional Requirements Demo 2]]
