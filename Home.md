@@ -33,7 +33,8 @@ Demo 2
 | Resources | Description |
 |-----------|-------------|
 |[User Manual](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)| The user manual|
-|[SRS Doc](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-Demo-2)| Introduction to the SRS|
+|[SRS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-Demo-2)| Introduction to the SRS Doc|
+|[SAS Document](https://github.com/COS301-SE-2026/Veritas-Lab/wiki/Introduction-SAS-DEMO-2)| Introduction to the SAS Doc|
 
 </div>
 </div>
