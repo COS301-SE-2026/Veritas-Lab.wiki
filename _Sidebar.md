@@ -40,6 +40,7 @@
 ### [[Coding Standards Document| Coding Standards Demo2 ]]
 ### [[ User Manual Document| User Manual Document Demo 2]]
 ### [[Testing Policy Document| Testing Policy Document Demo 2]]
+### [[ Wire Frame | Wire Frame Demo 2]]
 
 ----
 
