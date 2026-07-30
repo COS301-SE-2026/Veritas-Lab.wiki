@@ -34,12 +34,12 @@
 1.  [[Architectural Requirements|]]
 1.  [[Technology Requirements|]]
 1.  [[API Contracts| API Contracts Demo 2]]
-1.  [[Deployment|]]
+1.  [[Deployment|Deployment Demo 2]]
 
-### [[ Style Guide| ]]
+### [[ Style Guide| Style Guide Demo 2 ]]
 ### [[Coding Standards Document| Coding Standards Demo2 ]]
-### [[ User Manual Document| ]]
-### [[Testing Policy Document|]]
+### [[ User Manual Document| User Manual Document Demo 2]]
+### [[Testing Policy Document| Testing Policy Document Demo 2]]
 
 ----
 
