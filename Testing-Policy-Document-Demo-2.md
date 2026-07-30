@@ -26,8 +26,11 @@ Playwright was chosen as the End-to-End testing framework for the following reas
 #### Unit Testing
 Unit tests should be done with PyTest for the Frontend and Jest for the Backend. Furthermore, all unit tests must achieve an 85% coverage. The strategy of unit testing used by the system is White-Box Unit Testing.
 
+#### Integration Testing
+Big bang integration.
+
 #### End-to-End Testing
-End-to-End Tests should be written for each use case and must pass before merging to main (production).
+Playwright End-to-End Tests should be written for each use case and must pass before entering production.
 
 ### Environments:
 #### Development
