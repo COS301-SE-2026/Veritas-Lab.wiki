@@ -1,8 +1,55 @@
 # Frontend
 ## File structure
+## Frontend File Structure
+```
+frontend/
+├── public/ # Next.js application
+├── src/ # src
+│   ├── app/ # Pages
+│   │   ├── (auth)/ # auth
+│   │   │   ├── landing/ # landing page
+│   │   │   │   └── page.tsx
+│   │   │   ├── login/ # login page
+│   │   │   │   └── page.tsx
+│   │   │   └── register/ # register page
+│   │   │       └── page.tsx
+│   │   └── (sidebar)/ # any page located n sidebar
+│   │       ├── admin/ # admin page
+│   │       │   └── page.tsx
+│   │       ├── dashboard/ # Dashboard page
+│   │       │   └── page.tsx
+│   │       ├── case-page/ # case page
+│   │       │   └── page.tsx
+│   │       ├── workbench/ # workbench page
+│   │       │   └── page.tsx
+│   │       ├── help/ # help page
+│   │       │   └── page.tsx
+│   │       └── layout.tsx
+│   ├── assets/ # Icons, fonts, etc 
+│   ├── components/ # Reusable components
+|   |   ├── commons/ # Larger components
+|   |   └── ui/ # Small atomic components
+│   ├── hooks/ # Custom react hooks
+│   ├── styles/ # CSS and stylings
+│   └── types/ # Custom interfaces/types to used
+├── .gitignore
+├── eslint.config.mjs
+├── next.config.ts
+├── package.json
+├── postcss.config.mjs
+├── README.md
+└── tsconfig.json
+```
 
 ## Naming conventions
+- camel case used for everything
+- Constants in capital letters
 
+## General practices
+- Opening curly braces must not be on a new line
+
+## Coding Languages
+- TypeScript
 ----
 # Backend
 ## File structure
@@ -17,7 +64,7 @@
 <span>|   ├── tests/      #pyTest suite</span><br>
 <span>|   └── auth/       #authorization logic here</span><br>
 <span>├── requirements/</span><br>
-<span>| └── base.txt</span><br>
+<span>|   └── base.txt</span><br>
 <span>├── DockerFile</span><br>
 <span>├── docker-entrypoint.sh</span><br>
 <span>├── init_db.py   # A script to initialise the first user that go into the database using the .env</span><br>
