@@ -34,9 +34,9 @@
 1.  [[Architectural Requirements| Architectural Requirements Demo 2]]
 1.  [[Technology Requirements| Technology Requirements Demo 2]]
 1.  [[API Contracts| API Contracts Demo 2]]
-1.  [[Deployment|Deployment Demo 2]]
+1.  [[Deployment| Deployment Demo 2]]
 
-### [[ Style Guide| Style Guide Demo 2 ]]
+### [[ Style Guide| (https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/Veritas-Labs_BrandStyleGuide_Demo2.pdf)]]
 ### [[Coding Standards Document| Coding Standards Demo2 ]]
 ### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)
 ### [[Testing Policy Document| Testing Policy Document Demo 2]]
