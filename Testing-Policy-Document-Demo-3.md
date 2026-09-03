@@ -35,10 +35,17 @@ Unit tests should be done with PyTest for the Frontend and Jest for the Backend.
 #### Integration Testing
 Each developer is responsible for the integration tests of their own code. The method for integration testing is Top-Down. The Backend has integration tests with the database, and the collection of Backend and database has integration tests with the storage. Finally, the collection integrates with the Frontend.
 
+##### Example of Backend Integration Testing
+<img width="1422" height="796" alt="image" src="https://github.com/user-attachments/assets/18dbed90-4bed-4a92-abe7-11cc238b0903" />
 
+##### Example of Backend Intregration Testing
+<img width="1411" height="837" alt="image" src="https://github.com/user-attachments/assets/3488bbf5-17d8-49cf-ae21-bf519ca1342b" />
 
 #### End-to-End Testing
 Playwright End-to-End Tests should be written for each use case and must pass before entering production.
+
+##### Example of End-to-End Intregration Testing
+<img width="1400" height="207" alt="image" src="https://github.com/user-attachments/assets/700b68d6-f52e-47ed-924f-50ecd2c3bffe" />
 
 ### Environments:
 #### Development
