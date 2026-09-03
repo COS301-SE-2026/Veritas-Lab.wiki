@@ -43,12 +43,12 @@
 
 ## Demo 3
 ### SRS 
-1.  [[Introduction | Introduction Demo 2]]
-1.  [[User Stories | User Stories Demo 2]]
-1.  [[Use Case Diagrams| Use Case Diagrams Demo 2]]
-1.  [[Functional Requirements| Functional Requirements Demo 2]]
-1.  [[Non-Functional Requirements| Non-Functional Requirements Demo 2]]
-1.  [[Domain Model| Domain Model Demo 2]]
+1.  [[Introduction | Introduction Demo 3]]
+1.  [[User Stories | User Stories Demo 3]]
+1.  [[Use Case Diagrams| Use Case Diagrams Demo 3]]
+1.  [[Functional Requirements| Functional Requirements Demo 3]]
+1.  [[Non-Functional Requirements| Non-Functional Requirements Demo 3]]
+1.  [[Domain Model| Domain Model Demo 3]]
 
 ### SAS
 1.  [[Introduction| Introduction SAS DEMO 3]]
