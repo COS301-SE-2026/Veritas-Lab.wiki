@@ -1,5 +1,8 @@
 ## Testing Policy Document
 
+### Introduction
+The following document is the Testing Policy Document of Veritas Labs. It outlines the technologies, procedure and requirements followed when testing the system.
+
 ### Software/Technology for Testing:
 
 #### PyTest
