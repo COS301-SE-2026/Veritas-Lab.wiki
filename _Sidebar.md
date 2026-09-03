@@ -42,7 +42,24 @@
 ### [[Testing Policy Document| Testing Policy Document Demo 2]]
 
 ## Demo 3
+### SRS 
+1.  [[Introduction | Introduction Demo 2]]
+1.  [[User Stories | User Stories Demo 2]]
+1.  [[Use Case Diagrams| Use Case Diagrams Demo 2]]
+1.  [[Functional Requirements| Functional Requirements Demo 2]]
+1.  [[Non-Functional Requirements| Non-Functional Requirements Demo 2]]
+1.  [[Domain Model| Domain Model Demo 2]]
 
-1.  [[Domain Model| Domain Model Demo 3]]
+### SAS
+1.  [[Introduction| Introduction SAS DEMO 3]]
+1.  [[Architectural Requirements| Architectural Requirements Demo 3]]
+1.  [[Technology Requirements| Technology Requirements Demo 3]]
+1.  [[API Contracts| API Contracts Demo 3]]
+1.  [[Deployment| Deployment Demo 3]]
+
+### [Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_3/Veritas-Labs_BrandStyleGuide_Demo3.pdf)
+### [[Coding Standards Document| Coding Standards Demo 3 ]]
+### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_3/User-Manual-Veritas-Lab.pdf)
+### [[Testing Policy Document| Testing Policy Document Demo 3]]
 
 ## [[Database]]
