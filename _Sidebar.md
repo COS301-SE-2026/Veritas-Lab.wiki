@@ -61,7 +61,7 @@
 
 ### [Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_3/Veritas-Labs_BrandStyleGuide_Demo3.pdf)
 ### [[Coding Standards Document| Coding Standards Demo 3 ]]
-### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_3/User-Manual-Veritas-Lab.pdf)
+### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)
 ### [[Testing Policy Document| Testing Policy Document Demo 3]]
 
 ## [[Database]]
