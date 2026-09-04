@@ -56,6 +56,8 @@
 1.  [[Technology Requirements| Technology Requirements Demo 3]]
 1.  [[API Contracts| API Contracts Demo 3]]
 1.  [[Deployment| Deployment Demo 3]]
+1.  [[NFR Testing| NFR Testing Demo 3]]
+1.  [[NFR Traceability Matrix| NFR Traceability Matrix Demo 3]]
 
 ### [Style Guide](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_3/Veritas-Labs_BrandStyleGuide_Demo3.pdf)
 ### [[Coding Standards Document| Coding Standards Demo 3 ]]
