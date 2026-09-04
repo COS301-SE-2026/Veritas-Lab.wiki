@@ -1,2 +1,2 @@
 # API Contract on Swagger
-![API Contract](https://veritaslab.app/api/docs)
+[https://veritaslab.app/api/docs](https://veritaslab.app/api/docs)
