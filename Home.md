@@ -52,7 +52,6 @@ Demo 2
 |-----------|-------------|------|
 | Frontend | Next.js with React | <img src="https://skillicons.dev/icons?i=next,react"/> |
 | Backend | Python, FastAPI | <img src="https://skillicons.dev/icons?i=py,fastapi"/> |
-| Search | OpenSearch |  |
 | Database | PostgreSQL | <img src="https://skillicons.dev/icons?i=postgresql"/> |
 | Storage | AWS S3 | <img src="https://skillicons.dev/icons?i=aws"/> |
 | Machine Learning & Computer Vision | Pytorch, OpenCV, Hugging Face | <img src="https://skillicons.dev/icons?i=pytorch,opencv"/> |
