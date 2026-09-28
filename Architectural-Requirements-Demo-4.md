@@ -15,7 +15,7 @@ The team was limited to $50/month and had to prioritise open-source software.
 
 ## Architecture diagram
 
-<img width="2336" height="1654" alt="Architecturepng" src="https://github.com/user-attachments/assets/e22fc9ca-a9df-464a-b0ca-2fe1335652db" />
+<img width="2340" height="1554" alt="Architecturepng" src="https://github.com/user-attachments/assets/e22fc9ca-a9df-464a-b0ca-2fe1335652db" />
 
 
 ## Mapping Quality Requirements to Architectural Decisions
