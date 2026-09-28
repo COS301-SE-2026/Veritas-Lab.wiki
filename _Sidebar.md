@@ -41,6 +41,7 @@
 ### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)
 ### [[Testing Policy Document| Testing Policy Document Demo 2]]
 
+---
 ## Demo 3
 ### SRS 
 1.  [[Introduction | Introduction Demo 3]]
@@ -63,5 +64,9 @@
 ### [[Coding Standards Document| Coding Standards Demo 3 ]]
 ### [ User Manual Document ](https://github.com/COS301-SE-2026/Veritas-Lab/blob/main/Docs/Demo_2/User-Manual-Veritas-Lab.pdf)
 ### [[Testing Policy Document| Testing Policy Document Demo 3]]
+
+---
+
+## Demo 4
 
 ## [[Database]]
