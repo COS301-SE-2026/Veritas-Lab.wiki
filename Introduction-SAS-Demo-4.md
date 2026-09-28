@@ -6,7 +6,9 @@ Its purpose is to provide software engineers, developers, and technical stakehol
 Veritas Labs is a specialized platform built to assist insurance fraud investigators with case management and evidence evaluation.
 
 ## Scope
-The system encompasses .png and .pdf media ingestion, specialized analytical tooling, and integrated AI pipelines designed to surface fraud indicators within images. The .pdf ai analysis with other more images, videos and audio will be added at a later date.
+The system encompasses .png , .jpeg , .jpg, .mp4 and .pdf media ingestion, specialized analytical tooling, and integrated AI pipelines designed to surface ai indicators within the media files which could allude to fraud. 
+We also provide the ability to leave annotations on the media files and have Ai generated annotations to help.
+We also provide an easy to understand meta-data analysis view. 
 
 # [[Architectural Requirements| Architectural Requirements Demo 4]]
  
