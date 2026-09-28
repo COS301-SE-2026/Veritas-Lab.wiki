@@ -29,4 +29,4 @@ The team was limited to $50/month and had to prioritise open-source software.
 |NF4.1: Each page should have a rating of 80% or higher on Google Lighthouse for accessibility.| Since we are using a 3-layer architecture the presentation layer can have changes without affect the raw business logic therefore the pages can be changed until the requirements are met without breaking the other layers|
 |NF5.1: Recovery within 5 minutes of failure| We have auto recovery scripts on the backend deployment| 
 
-# [[Technology Requirements| Technology Requirements Demo 3]]
+# [[Technology Requirements| Technology Requirements Demo 4]]
