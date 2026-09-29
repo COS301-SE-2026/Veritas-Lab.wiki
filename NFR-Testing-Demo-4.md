@@ -303,3 +303,5 @@ Raw output: [`evidence/QR-07-existing-suite.txt`](evidence/QR-07-existing-suite.
 
 **Scope note:** email addresses and usernames are stored in plaintext because login looks users up by email; only passwords are hashed.
 
+[NFR QRs.zip](https://github.com/user-attachments/files/32833246/NFR.QRs.zip)
+[imgs.zip](https://github.com/user-attachments/files/32833250/imgs.zip)
