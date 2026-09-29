@@ -16,8 +16,8 @@ Every command is also listed in [`nfr/README.md`](../../nfr/README.md).
 | [QR-02](#qr-02--availability) | ≥ 99.9% uptime | **99.918%** |
 | [QR-03](#qr-03--accessibility) | Every page ≥ 90 | 6 of 9 pages; lowest 85 |
 | [QR-04](#qr-04--performance-page-load) | Every page ≥ 90 and LCP ≤ 2.5 s | 7 of 9 pages; lowest 77, LCP 4.75 s |
-| [QR-05](#qr-05--maintainability-test-coverage) | Total line coverage ≥ 85% | Total line coverage:  |
-| [QR-06](#qr-06--reliability-recoverability) | Detect ≤ 5 min; MTTR ≤ 5 min in 3/3 drills and all real incidents | | 
+| [QR-05](#qr-05--maintainability-test-coverage) | Total line coverage ≥ 85% | Total line coverage: 88% |
+| [QR-06](#qr-06--reliability-recoverability) | Detect ≤ 5 min; MTTR ≤ 5 min in 3/3 drills and all real incidents | 2/3 drills pass and recover within 5 minutes| 
 | [QR-07](#qr-07--security-password-protection) | 100% bcrypt cost ≥ 12; 0 leaks; HttpOnly + Secure | 4/4 bcrypt cost 12; 0 of 5 responses; 0 of 31 routes; 3/3 cookies | 
 
 ## 3.3.1 Quality Requirement Mapping
