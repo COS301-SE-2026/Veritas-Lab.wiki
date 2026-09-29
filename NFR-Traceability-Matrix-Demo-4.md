@@ -1,5 +1,3 @@
-# NFR Traceability Matrix
-
 This matrix traces each quality requirement in the [Non-Functional Requirements](Non_Functional_Requirements.md) to:
 1. the architectural tactic in the SAS that is meant to achieve it;
 2. the executable test that measures it;
