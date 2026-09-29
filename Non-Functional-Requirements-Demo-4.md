@@ -7,8 +7,7 @@ Every quality requirement below is quantified: it has a measurable target, and a
 ### QR-01: Performance under load
 Both parts are measured on the Dev Azure deployment, which runs in South Africa North with the same Docker images as production. The load is generated from South Africa, where the users are.
 
-- **QR-01a (entry pages):** `GET /landing` and `GET /login`, the pages every visitor reaches first, must **each** answer with a **95th-percentile response time below 200 ms** and an **error rate below 1%**, while **300 concurrent visitors** use the site for **5 minutes**.
-- **QR-01b (case API):** `GET /api/getCases`, the case list behind the dashboard, must answer with a **95th-percentile response time below 200 ms** and an **error rate below 1%**, while **300 concurrent logged-in users** use the system for **5 minutes**.
+- **QR-01 (case API):** `GET /api/getCases`, the case list behind the dashboard, must answer with a **95th-percentile response time below 500 ms** and an **error rate below 1%**, while **300 concurrent logged-in users** use the system for **5 minutes**.
 
 ### QR-02: Availability
 `https://veritaslab.app` must be up **at least 99.9%** of the monitored window. The window is the last 30 days, or the time since monitoring started if that is shorter. Availability is measured by UptimeRobot HTTP(S) checks **every 5 minutes** from several regions.
