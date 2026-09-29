@@ -1,4 +1,4 @@
-Each quality requirement from the [Non-Functional Requirements](Non_Functional_Requirements.md) has at least one executable, repeatable test. This page gives, for each requirement:
+This page gives, for each non functional requirement:
 - its test and the architectural tactic it verifies;
 - the command to reproduce it;
 - the measured result;
@@ -302,6 +302,8 @@ The only other write is the SQL seed of the `SYSTEM_INIT` system account (see Fi
 Raw output: [`evidence/QR-07-existing-suite.txt`](evidence/QR-07-existing-suite.txt), [`evidence/QR-07-output.txt`](evidence/QR-07-output.txt), [`evidence/QR-07-junit.xml`](evidence/QR-07-junit.xml)
 
 **Scope note:** email addresses and usernames are stored in plaintext because login looks users up by email; only passwords are hashed.
+
+# Zips containing our evidence files
 
 [NFR QRs.zip](https://github.com/user-attachments/files/32833246/NFR.QRs.zip)
 [imgs.zip](https://github.com/user-attachments/files/32833250/imgs.zip)
