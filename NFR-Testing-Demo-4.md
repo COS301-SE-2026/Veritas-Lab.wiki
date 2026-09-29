@@ -1,5 +1,3 @@
-# NFR Testing
-
 Each quality requirement from the [Non-Functional Requirements](Non_Functional_Requirements.md) has at least one executable, repeatable test. This page gives, for each requirement:
 - its test and the architectural tactic it verifies;
 - the command to reproduce it;
