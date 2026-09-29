@@ -7,6 +7,8 @@ Each quality requirement from the [Non-Functional Requirements](Non_Functional_R
 Every command is also listed in [`nfr/README.md`](../../nfr/README.md).
 
 ## Results summary
+[NFR QRs.zip](https://github.com/user-attachments/files/32833180/NFR.QRs.zip)
+
 
 | ID | Target | Actual |
 |---|---|---|
